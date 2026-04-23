@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Lab Test</title>
+</head>
+<body>
+
+<h1 style="text-align:center;">Lab Test</h1>
+<p style="text-align:center;">This is a basic HTML-only website with common tags.</p>
+
+<p style="text-align:center;">
+    <a href="index.html">Page 1</a> |
+    <a href="page2.html">Page 2</a> |
+    <a href="contact.html">Page 3</a>
+</p>
+
+<hr>
+
+<h2 style="text-align:center;">My Space</h2>
+
+<p style="text-align:center;">
+    This is my personal space and I would like to welcome you here.<br>
+    <i>Do feel free to roam around and let me know what you think about my space.</i><br>
+    I do like to feel strong and intelligent by doing web experiment.
+</p>
+
+<p style="text-align:center;">
+    <img src="logo.png" alt="The British College Logo" width="200">
+</p>
+
+<h3 style="text-align:center;">Our Services</h3>
+
+<ul style="text-align:center; list-style:none;">
+    <li>Web Development</li>
+    <li>Mobile App Development</li>
+    <li>Digital Marketing</li>
+</ul>
+
+<hr>
+
+<p style="text-align:center;">
+    © 2025 My Simple Website. All rights reserved.
+</p>
+
+</body>
+</html>
+🔹 2. page2.html (Content Page)
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Page 2</title>
+</head>
+<body style="background-color:#dfeadf;">
+
+<h1 style="text-align:center;">Welcome to My Website</h1>
+
+<p style="text-align:center;">
+    Using the following links you can navigate to another page.
+</p>
+
+<p style="text-align:center;">
+    <a href="index.html">Page 1</a> |
+    <a href="page2.html">Page 2</a> |
+    <a href="contact.html">Page 3</a>
+</p>
+
+<hr>
+
+<p>Some of the equations I am familiar with are:</p>
+
+<div style="border:1px solid green; padding:10px;">
+    (a+b)<sup>2</sup> = a<sup>2</sup> + 2ab + b<sup>2</sup><br>
+    CH<sub>4</sub> + 2O<sub>2</sub> → CO<sub>2</sub> + 2H<sub>2</sub>O
+</div>
+
+<h3 style="background:black; color:white;">A sample table</h3>
+
+<table border="1" cellpadding="10">
+    <tr>
+        <th>S.No</th>
+        <th>Country</th>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>Nepal</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>UK</td>
+    </tr>
+    <tr>
+        <td>3</td>
+        <td>USA</td>
+    </tr>
+</table>
+
+</body>
+</html>
+🔹 3. contact.html (Contact Form)
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact Form</title>
+</head>
+<body>
+
+<h1 style="text-align:center;">Contact Form.</h1>
+
+<p style="text-align:center;">
+    Using the following links you can navigate to another page.
+</p>
+
+<p style="text-align:center;">
+    <a href="index.html">Page 1</a> |
+    <a href="page2.html">Page 2</a> |
+    <a href="contact.html">Page 3</a>
+</p>
+
+<br>
+
+<form style="width:400px; margin:auto; border:1px solid black; padding:20px; border-radius:10px;">
+    
+    <p>Please fill in following form.</p>
+
+    Last Name: <input type="text" placeholder="Enter your last name"><br><br>
+    
+    First Name: <input type="text" placeholder="Enter your first name"><br><br>
+    
+    Email: <input type="email" placeholder="Enter your email"><br><br>
+    
+    Address: <in
